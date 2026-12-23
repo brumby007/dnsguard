@@ -1,0 +1,24 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+captures/
+.cxx/
+
+# 本机路径配置
+local.properties
+
+# 签名密钥与密码（不公开）
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# 工具与系统文件
+.workbuddy/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DNS卫士</string>
+
+    <string name="tab_home">首页</string>
+    <string name="tab_log">记录</string>
+    <string name="tab_stats">统计</string>
+    <string name="tab_rules">规则</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="status_on">防护已开启</string>
+    <string name="status_off">防护已关闭</string>
+    <string name="status_on_desc">所有域名的 DNS 请求正在实时过滤</string>
+    <string name="status_off_desc">点击开关开始过滤广告与追踪域名</string>
+
+    <string name="today_query">今日查询</string>
+    <string name="today_blocked">今日拦截</string>
+    <string name="block_rate">拦截率</string>
+
+    <string name="recent">最近访问</string>
+    <string name="view_all">查看全部</string>
+    <string name="no_data">暂无数据</string>
+
+    <string name="search_hint">搜索域名</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_blocked">已拦截</string>
+    <string name="filter_allowed">已放行</string>
+
+    <string name="stats_week">近 7 天查询趋势</string>
+    <string name="stats_top_domain">访问最多的域名</string>
+    <string name="stats_top_rule">命中最多的规则</string>
+
+    <string name="rules_custom">自定义规则</string>
+    <string name="rules_sub">规则订阅</string>
+    <string name="rules_add_hint">输入域名或 AdGuard 规则，如 ||ads.com^</string>
+    <string name="rules_add">添加</string>
+    <string name="rules_empty">还没有规则，添加一条或导入订阅</string>
+    <string name="rules_total">共 %1$d 条规则生效</string>
+
+    <string name="sub_add">添加订阅</string>
+    <string name="sub_name_hint">订阅名称</string>
+    <string name="sub_url_hint">规则列表地址（http/https）</string>
+    <string name="sub_empty">暂无订阅源</string>
+    <string name="sub_updated">更新于 %1$s</string>
+    <string name="sub_never">尚未更新</string>
+
+    <string name="settings_upstream">上游 DNS</string>
+    <string name="settings_upstream_desc">放行的域名通过这里解析</string>
+    <string name="settings_block_mode">拦截响应方式</string>
+    <string name="settings_retention">记录保留时长</string>
+    <string name="settings_apps">按应用分流</string>
+    <string name="settings_apps_desc">选中的应用不经过本应用，不拦截也不记录</string>
+    <string name="settings_misc">其他</string>
+    <string name="settings_help">使用帮助</string>
+    <string name="settings_about">关于</string>
+
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_delete">删除</string>
+    <string name="btn_update">立即更新</string>
+    <string name="btn_test">测试延迟</string>
+</resources>

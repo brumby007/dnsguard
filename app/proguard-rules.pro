@@ -1,0 +1,4 @@
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class com.dnsguard.dns.** { *; }
+-keepattributes *Annotation*

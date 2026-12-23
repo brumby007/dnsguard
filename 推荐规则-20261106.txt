@@ -1,0 +1,144 @@
+! ============================================================
+! DNS卫士 推荐拦截规则 v1  (2026-11-06 生成)
+! 依据：dnsguard_domains_20261106_2222.txt 共 1291 个域名
+! 用法：规则页 → 批量导入 → 从剪贴板粘贴 → 导入
+! 说明：A 组可直接用；B 组有副作用，按需启用；C 组待观察
+! ============================================================
+
+! ---------- A 组：广告平台 / 广告 SDK（低风险，建议全开） ----------
+! 程序化广告交易(RTB/ADX)、广告监测、广告 SDK 基础设施
+||1rtb.net^
+||advlion.com^
+||mentamob.com^
+||premiumads.net^
+||ubixioe.com^
+||inteyun.cn^
+||zlwh2026.com^
+||yunxish.com^
+||tqads.com^
+||adhuanxiao.com^
+||novaadx.cn^
+||reachmax.cn^
+||voiceads.cn^
+||adwangmai.com^
+||66mobi.com^
+||funmob.cn^
+||vlion.cn^
+||ksord.com^
+||ctobsnssdk.com^
+||pangolin-sdk-toutiao1.com^
+||deepleaper.com^
+||qchannel03.cn^
+
+! 厂商广告位
+||api.ad.xiaomi.com^
+||log.ad.xiaomi.com^
+||wtradv.market.xiaomi.com^
+||adv.sec.miui.com^
+||ads-img-al.xhscdn.com^
+
+! 百度广告点击与积分墙
+||nsclick.baidu.com^
+||integralwall.baidu.com^
+
+! ---------- B 组：统计 / 遥测 / 埋点（多数低风险） ----------
+! 小米统计与错误上报
+||tracking.miui.com^
+||apm-rum.inf.miui.com^
+||sentry.d.xiaomi.net^
+||sdkconfig.xiaomi.com^
+
+! 华为云 metrics 与设备画像
+||metrics1-drcn.dt.dbankcloud.cn^
+||wisedevice-drcn.things.dbankcloud.cn^
+
+! 字节 / 火山
+||apmplus.volces.com^
+||path2.xtracloud.net^
+||volceapplog.com^
+
+! 腾讯监控与埋点
+||galileotelemetry.tencent.com^
+||rmonitor.qq.com^
+||oth.eve.mdt.qq.com^
+||oth.str.mdt.qq.com^
+||otheve.beacon.qq.com^
+||h.trace.qq.com^
+||analytics.map.qq.com^
+||tdid.m.qq.com^
+||android.bugly.qq.com^
+
+! Google 遥测
+||beacons.gvt2.com^
+||firebaselogging.googleapis.com^
+||locationhistoryplacedetails-pa.googleapis.com^
+
+! 百度统计与上报
+||ug.baidu.com^
+||hmma.baidu.com^
+||dig.bdurl.net^
+||upl-v3.baidu.com^
+||daup.map.baidu.com^
+||audiotest.baidu.com^
+
+! 其他第三方埋点 / 设备指纹
+||requality.android.shouji.sogou.com^
+||datahubtrack.com^
+||statisticslinks.com^
+||fengkongcloud.com^
+||sensors.hynex.com.cn^
+||logsdata.cxkfwn.com^
+||analysis-rcv.guangyapan.com^
+||sdktt.data.comfylink.com^
+
+! ============================================================
+! 以下为「有副作用」项，默认不启用，需要时手动去掉 ! 前缀
+! ============================================================
+
+! 小米设备令牌(187次)：拦后可能影响小米账号同步、推送、云服务
+!||metok.sys.miui.com^
+
+! 小米安全中心/反诈上报(17次)：拦后应用安装不再云端扫描、网址检测与反诈提醒失效
+!||api.sec.miui.com^
+!||data.sec.miui.com^
+!||api.transfer.sec.miui.com^
+!||url-detect.engine.mi.com^
+!||static-verify.sec.xiaomi.com^
+
+! 小米配置中心(113次)：拦后部分系统功能可能取不到配置
+!||mcc.inf.miui.com^
+
+! 小米推送 / 米家 IoT：拦后收不到推送、智能家居离线
+!||resolver.msg.xiaomi.com^
+!||cn.mqtt.io.mi.com^
+
+! 腾讯 TMF SDK(115次)：部分 App 的推送/统计框架，拦后可能影响该 App
+!||tmfsdk4.m.qq.com^
+!||tmfsdktcp.m.qq.com^
+
+! Google 网络探测与核心服务：拦后可能误判"无网络"
+!||clients3.google.com^
+
+! 百度风控(设备指纹)：拦后百度系登录可能要求验证码
+!||sofire.baidu.com^
+
+! 加固/风控 SDK：拦后部分 App 可能启动异常
+!||avlyun.com^
+!||alibabachengdun.com^
+
+! ============================================================
+! C 组：命名可疑但未确认（观察，暂不启用）
+! 多为随机字符域名，可能是广告反作弊或 CDN 鉴权，拦了大概率无感
+! ============================================================
+!||qrstuvwxyzab.com^
+!||vegslb.com^
+!||jomoxc.com^
+!||sjxydc.com^
+!||fxltsbl.com^
+!||pkoplink.com^
+!||gshdw.cyou^
+!||puata.info^
+!||ddh9.cn^
+!||yingt.fun^
+!||kuiniuca.com^
+!||comfylink.com^

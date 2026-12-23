@@ -1,0 +1,48 @@
+! ============================================================
+! DNS卫士 安全/反诈上报拦截规则  (2026-11-06)
+! 来源：dnsguard_domains_20261106_2222.txt 中的 sec / security 类域名
+! 用法：规则页 → 批量导入 → 粘贴 → 导入
+!
+! ⚠️ 启用后：应用安装不再云端查毒、可疑网址不再拦截、反诈提醒不触发
+!    请确认自己有能力判断风险再启用，家人共用手机时慎用
+! ============================================================
+
+! ---------- S1 纯上报 / 云端检测（只损失"联网核查"能力） ----------
+! 上传安装包信息、访问网址、短信链接做云端判定，本地功能不受影响
+||api.sec.miui.com^
+||data.sec.miui.com^
+||api.transfer.sec.miui.com^
+||api.tw06.xlmc.sec.miui.com^
+||url-detect.engine.mi.com^
+||static-verify.sec.xiaomi.com^
+||api.miui.security.xiaomi.com^
+||pre-api.miui.security.xiaomi.com^
+||logupdate.avlyun.sec.miui.com^
+||tz.sec.xiaomi.com^
+
+! ---------- S2 安全组件更新（拦了病毒库停更，但上报也会断） ----------
+! 这条链同时承担"病毒库下发"和"扫描结果回传"，按需选择
+||virus-engine.sec.miui.com^
+||flash.sec.miui.com^
+||update.avlyun.sec.miui.com^
+||srv.sec.miui.com^
+
+! ---------- S3 认证 / 设备标识（可能导致安全功能异常） ----------
+! 拦了可能出现"安全组件初始化失败"、游戏/支付安全校验报错
+||auth.be.sec.miui.com^
+||port.sec.miui.com^
+||gc.sec.miui.com^
+||game.sec.miui.com^
+||font.sec.miui.com^
+
+! ---------- 其他厂商安全 SDK ----------
+||mshield.baidu.com^
+||alibabachengdun.com^
+||avlyun.com^
+
+! ============================================================
+! 备注：
+! 1. adv.sec.miui.com 属于小米广告位，不在本文件，已归入广告组
+! 2. 若只想最小代价换隐私，仅启用 S1 即可（S2/S3 影响系统安全功能）
+! 3. 拦截后若"手机管家"提示异常，把 S3 整组加白名单即可恢复
+! ============================================================
